@@ -8,17 +8,6 @@ menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => 
   if (menu.classList.contains('show')) bootstrap.Collapse.getOrCreateInstance(menu).hide();
 }));
 
-// Project module tabs
-const info = document.getElementById('module-info');
-const tabs = document.querySelectorAll('.tab');
-tabs.forEach(tab => tab.addEventListener('click', () => {
-  tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-pressed', 'false'); });
-  tab.classList.add('active');
-  tab.setAttribute('aria-pressed', 'true');
-  info.textContent = tab.dataset.info;
-  info.classList.remove('pop'); void info.offsetWidth; info.classList.add('pop');
-}));
-
 // Contact form: FormSubmit emails each message to Yamini
 document.getElementById('contact-form').addEventListener('submit', async event => {
   event.preventDefault();

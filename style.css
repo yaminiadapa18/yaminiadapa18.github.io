@@ -48,8 +48,6 @@ footer{background:var(--band);padding:2rem 0;border-top:1px solid var(--line)}
 }
 @media (max-width:575px){
   .hero .btn,#contact-form .btn{width:100%}
-  .project .btn-group{display:grid;gap:.5rem;width:100%}
-  .project .btn-group>.btn{margin:0!important;border-radius:6px!important}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
@@ -59,16 +57,12 @@ footer{background:var(--band);padding:2rem 0;border-top:1px solid var(--line)}
 .skill{height:100%}
 .skill p{margin:0}
 .project{margin-bottom:1.5rem}
-.tab{color:var(--ink);border:1px solid var(--ink)}
-.tab:hover{color:var(--accent);border-color:var(--accent)}
-.tab.active,.tab.active:hover,.btn.tab:active{background:var(--accent);border-color:var(--accent);color:var(--white)}
-.module-info.pop{animation:pop .35s ease}
-@keyframes pop{from{opacity:0}}
 @media (hover:hover){
   .box:hover{background:var(--accent);border-color:var(--accent);color:var(--white);box-shadow:0 14px 30px color-mix(in srgb,var(--accent) 35%,transparent)}
   .box:hover h3{color:var(--white)}
   .skill:hover{transform:scale(1.06)}
   .project:hover{transform:scale(1.02)}
-  .box:hover .tab:not(.active){color:var(--white);border-color:var(--white)}
-  .box:hover .tab.active{background:var(--white);border-color:var(--white);color:var(--accent)}
 }
+.project h4{font-size:1rem;font-weight:700;margin:1.25rem 0 .75rem}
+.module{height:100%;border:1px solid var(--line);border-radius:6px;padding:.75rem;font-size:.95rem}
+.module strong{display:block;margin-bottom:.25rem}
